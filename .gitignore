@@ -19,6 +19,7 @@ instance/
 # Node dependencies and build output
 node_modules/
 dist/
+frontend-build.zip
 
 # Environment variables and credentials
 .env

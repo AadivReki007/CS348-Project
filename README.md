@@ -61,4 +61,13 @@ Open `http://localhost:5173` to access the application.
 
 ## Deployment
 
-Public application url: 
+The application is deployed on Google Cloud Platform
+using a Compute Engine virtual machine.
+
+- Operating system: Ubuntu 24.04 LTS
+- Web server: Nginx
+- Backend server: Gunicorn
+- Frontend: React production build
+- Database: SQLite on Google Cloud persistent disk
+
+Application URL: http://35.209.0.21
